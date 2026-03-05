@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 1</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./css/output.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="font-['Poppins'] flex items-center">
+      <div
+        class="flex w-[70%] me-15 items-center shadow-2xl rounded-br-[50px] py-8 ps-20"
+      >
+        <img class="w-35 block me-3" src="./Images/logo-book-shop.png" alt="" />
+        <div class="ms-4">
+          <ul class="flex gap-x-5 font-bold text-gray-600">
+            <li
+              class="relative text-[#758bfd] after:absolute after:w-13 after:h-2 after:rounded-t-3xl after:bg-[#758bfd] after:top-16 after:start-0"
+            >
+              Home
+            </li>
+            <li class="hover:text-[#758bfd] duration-300 cursor-pointer">
+              Books
+            </li>
+            <li class="hover:text-[#758bfd] duration-300 cursor-pointer">
+              Collections<i
+                class="cursor-pointer ms-1 fa-solid fa-angle-down"
+              ></i>
+            </li>
+            <li class="hover:text-[#758bfd] duration-300 cursor-pointer">
+              Categories<i
+                class="cursor-pointer ms-1 fa-solid fa-angle-down"
+              ></i>
+            </li>
+            <li class="hover:text-[#758bfd] duration-300 cursor-pointer">
+              Pages<i class="cursor-pointer ms-1 fa-solid fa-angle-down"></i>
+            </li>
+            <li class="hover:text-[#758bfd] duration-300 cursor-pointer">
+              Contact
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <span
+          class="relative after:absolute after:text-sm after:w-5 after:text-white after:h-5 after:rounded-full after:text-center after:content-['0'] after:font-semibold after:bg-[#ff006f] after:-top-5 after:start-10"
+        ></span>
+        <span class="border border-gray-300 rounded-full px-3.5 py-4 me-5"
+          ><i class="fa-solid fa-bag-shopping text-[22px]"></i
+        ></span>
+        <button
+          type="button"
+          class="bg-[#758bfd] text-white rounded-4xl py-3 cursor-pointer px-5 font-bold"
+        >
+          <i class="fa-solid fa-user"></i>Login/Register
+        </button>
+      </div>
+    </nav>
+
+    <main class="font-['Roboto'] w-[85%] mx-auto">
+      <section>
+        <div class="flex justify-between">
+          <div class="py-30 w-[45%]">
+            <h1 class="text-[65px] font-bold leading-20">
+              Huge collection of <span class="text-[#758bfd]">best books</span>
+            </h1>
+            <p class="font-light mt-8 text-[24px] leading-10 text-gray-400">
+              An online book is a resource in book-like form that is only
+              available to read on the Internet. It differs from the common idea
+              of an e-book.
+            </p>
+            <div class="relative w-full mt-10">
+              <input
+                type="text"
+                placeholder="Book name, Author, Keyword, ..."
+                class="w-full shadow-md rounded-full py-5 pl-5 pr-32 placeholder:text-sm"
+              />
+
+              <button
+                type="submit"
+                class="absolute cursor-pointer right-1 top-1 bottom-1 px-7 rounded-full bg-[#758bfd] text-white font-semibold"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+                Search
+              </button>
+            </div>
+          </div>
+          <div
+            class="mt-10 w-[40%] relative after:absolute after:w-120 after:h-120 after:rotate-18 after:rounded-[80px] after:bg-[#758bfd] after:top-40 after:-left-10 after:-z-10 before:absolute before:w-120 before:h-30 before:bg-white before:-bottom-19.5 before:-left-10 before:z-20"
+          >
+            <img
+              class="relative z-10 w-full"
+              src="./Images/layer-slider-model.png"
+              alt=""
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
